@@ -11,6 +11,12 @@
   * plugin
     * lombok plugin
     * iBatis/myBatis mini plugin
+* PyCharm 3.5.4
+  * Anaconda 5.0
+  * KoNLPy
+  * scikit-learn
+  * tensorflow
+  * matplotlib
 
 ### 데이터베이스
 * MySQL
