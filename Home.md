@@ -8,9 +8,9 @@
 * Intellij IDEA
   * Spring 4.3.9 RELEASE
   * Maven
-* plugin
-  * lombok plugin
-  * iBatis/myBatis mini plugin
+  * plugin
+    * lombok plugin
+    * iBatis/myBatis mini plugin
 
 ### 데이터베이스
 * MySQL
